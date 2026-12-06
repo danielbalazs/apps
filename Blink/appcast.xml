@@ -5,5 +5,14 @@
     <link>https://github.com/danielbalazs/apps</link>
     <description>Blink updates</description>
     <language>en</language>
+    <item>
+      <title>Blink 0.6</title>
+      <pubDate>Sun, 06 Dec 2026 11:56:10 GMT</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>0.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Messages are now a compact one-line pill under the menu bar icon. Downloads are now a drag-to-install disk image.</p>]]></description>
+      <enclosure url="https://github.com/danielbalazs/apps/releases/download/blink-v0.6/Blink.dmg" type="application/octet-stream" sparkle:edSignature="X6ij58yRTwZjL6iVckuMvPTt6hX+UJ+et29Q3tIeBAm4YpbeU1YdLKKjwmFAWIaO5Tmj403HRyXdLTTY7B5qDA==" length="1902824" />
+    </item>
   </channel>
 </rss>
