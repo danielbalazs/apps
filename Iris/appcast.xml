@@ -5,5 +5,14 @@
     <link>https://github.com/danielbalazs/apps</link>
     <description>Iris updates</description>
     <language>en</language>
+    <item>
+      <title>Iris 0.6</title>
+      <pubDate>Sun, 06 Dec 2026 11:55:07 GMT</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>0.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>The “Copied” message is now a compact one-line pill under the menu bar icon. Downloads are now a drag-to-install disk image.</p>]]></description>
+      <enclosure url="https://github.com/danielbalazs/apps/releases/download/iris-v0.6/Iris.dmg" type="application/octet-stream" sparkle:edSignature="2wy+HmNUd0op4O/exiI9eGbrlZN1r1GQHgDeY1rEWjH/XTKlrlQOuZxY6e0njy+J8GIiNOx6H94dHBagWZtlCg==" length="2420029" />
+    </item>
   </channel>
 </rss>
